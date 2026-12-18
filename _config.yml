@@ -36,6 +36,13 @@ owner:
   name: "Jon Askonas"
   twitter: jonaskonas
 
+# Unlisted files: served at their URL but kept out of sitemap.xml
+defaults:
+  - scope:
+      path: "jaskonas_resume.pdf"
+    values:
+      sitemap: false
+
 include:
   - .htaccess
 exclude:
